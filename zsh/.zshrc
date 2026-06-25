@@ -42,4 +42,4 @@ source $ZSH/oh-my-zsh.sh
 # ─────── Aliases ───────
 source "$HOME/.sdkman/bin/sdkman-init.sh"
 
-. "$HOME/.local/bin/env"
+#. "$HOME/.local/bin/env"
